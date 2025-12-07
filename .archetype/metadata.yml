@@ -12,18 +12,31 @@ parameters:
     description: The copyright year for the project
     type: string
     default: "2025"
-  Project:
-    description: The project details
-    type: map[string]any
-    default:
-      ID: example
-      Name: Example Project
-      Description: An example project generated from an archetype  
-      Repository: github.com/dihedron/example-project
-      Module Path: github.com/dihedron/example-project
-  Compiler:
-    description: The compiler settings
-    type: map[string]any
-    default:
-      Name: golang
-      Version: 1.25.3
+  Project ID:
+    description: The project ID
+    type: string
+    default: example
+  Project Name:
+    description: The project name
+    type: string
+    default: Example Project
+  Project Description:
+    description: The project description
+    type: string
+    default: An example project generated from an archetype
+  Project Repository:
+    description: The project repository
+    type: string
+    default: github.com/dihedron/example-project
+  Project Module Path:
+    description: The project module path
+    type: string
+    default: github.com/dihedron/example-project
+  Compiler Name:
+    description: The compiler name
+    type: string
+    default: golang
+  Compiler Version:
+    description: The compiler version
+    type: string
+    default: 1.25.3

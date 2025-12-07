@@ -1,0 +1,12 @@
+version: 1
+parameters:
+  License: MIT
+  Author: Andrea Funtò
+  Copyright Year: "2025"
+  Project ID: example
+  Project Name: Example Project
+  Project Description: An example project generated from an archetype
+  Project Repository: github.com/dihedron/example-project
+  Project Module Path: github.com/dihedron/example-project
+  Compiler Name: golang
+  Compiler Version: 1.25.5

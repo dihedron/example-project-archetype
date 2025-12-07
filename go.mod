@@ -1,6 +1,6 @@
-module {{ index . "Project" "Module Path" }}
+module {{ index . "Project Module Path" }}
 
-go {{ index . "Compiler" "Version" }}
+go {{ index . "Compiler Version" }}
 
 require github.com/jessevdk/go-flags v1.6.1
 
